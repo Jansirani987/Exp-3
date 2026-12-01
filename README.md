@@ -37,7 +37,7 @@ Create database tables for Trains, Passengers, Tickets, and Schedules.
 
 ## PACKAGE DIAGRAM
 
-<img width="1031" height="800" alt="image" src="https://github.com/user-attachments/assets/c5ee4c48-5ac8-4d92-91ce-4432c4d251d8" />
+<img width="880" height="656" alt="image" src="https://github.com/user-attachments/assets/dfb256d1-0921-4bca-a36c-488ae17d4ddd" />
 
 
 # RESULT:
